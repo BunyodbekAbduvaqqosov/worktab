@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.button{
+background-color: transparent;
+color: #1DBF73;
+}
+.button:active{
+background-color: #1DBF73;
+color: #f4f4f4;
+}
+ .ikkita{
+    color: #1DBF73;
+ }
+
+ .input{
+ width: 500px;
+ }
+
+ .nayti{
+    margin-left: -90px;
+    background-color: #f4f4f4;
+ }
+ .nayti:hover{
+background-color: #FBA457;
+color: #f4f4f4;
+ }
+.buts{
+    border: white;
+}
+
+ .buts:hover{
+    border: #FBA457;
+    color: #FBA457;
+ }
+
+ .img{
+   width: 44px;
+   height: 44px;
+ }
+
+ .calm{
+ font-size: 13px;
+ }
+.buttonlar{
+background-color: transparent;
+border: 1px solid #1DBF73;
+color: #1DBF73;
+padding-inline: 100px;
+}
+
+
+.buttonlar:active{
+background-color: #1DBF73;
+border: 1px solid #1DBF73;
+color: #f4f4f4;
+}
+
+
+.buttonslar:active{ 
+ background-color: #1DBF73;
+ color: #f4f4f4;
+}
+
+.buttonslar{
+   min-height: 230px;
+   width: 330px;
+   background-color: transparent;
+   color: #1DBF73;
+   
+}
+.kasbi{
+color: #FBA457;
+}
+
+.imgni{
+height: 150px;
+width: 150px;
+}
+
+.buttos{
+   border: 1px solid #1DBF73;
+   max-width: 330px;
+   background-color: transparent;
+   color: #1DBF73;
+}
+.buttos:active{ 
+   background-color: #1DBF73;
+   color: #f4f4f4;
+  }
+
+  .textning{
+font-size: 15px;
+  }
+  
+.plastic{
+   max-width: 550px;
+   max-height: 70px;
+   border-radius: 20px; 
+}
+
+  .kontrakt{ 
+   height:100%;
+   background-image: url(../public/img/noutbook.jpg);
+   background-position: center;
+   background-size: cover;
+  }
+.img-names{
+   width: 50px;
+   height: 50px;
+} 
+
+.textbg{
+   background: #5E4EDB;
+}
+
+.footer{
+   background: #F2F0FE;
+   width: 100%;
+   height: 100%;
+}
